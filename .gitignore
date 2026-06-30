@@ -5,3 +5,11 @@ data/gtex/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Large re-downloadable raw data
+data/tox_eval_bench/faers_raw/
+data/sabdab/anarci_imgt_labels.json
+
+# External model repos (have their own git repos - use submodules or just note to clone separately)
+ABodyBuilder3/
+ITsFlexible/
