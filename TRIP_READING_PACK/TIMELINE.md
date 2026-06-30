@@ -1,178 +1,205 @@
-# Project Timeline — Tox-Eval Bench Round 2
-# Goal: paper ready to submit by ~August 20, 2026
+# Project Timeline — Realistic for a Month Away
 # Today: June 29, 2026
+# Target: Paper draft ready by August 20, 2026
 
 ---
 
-## BEFORE YOUR TRIP (June 29 – July 4, ~5 days)
-### Goal: Back up everything. Understand the project at a conceptual level.
+## WEEK 1 — UNDERSTAND (no code, no decisions yet)
+### Goal: Be able to explain the project to a stranger by end of week.
 
-Day 1 (today):
-  [ ] Read PROJECT_MAP.md top to bottom. No code. Just read.
-  [ ] Back up the entire /Independent_Research folder to external drive or Google Drive.
-      This is 6.7GB. Do not skip this. It cannot be regenerated easily.
-  [ ] Answer these 3 questions out loud:
-      - What is exp_aromatic_frac and why does it matter?
-      - Where do the toxicity labels come from?
-      - What did the Colab / ABodyBuilder3 actually do?
+Day 1-2: The biology
+  [ ] Read 01_WHAT_IS_THE_PROJECT.md fully
+  [ ] Watch the antibody structure video (06_VIDEOS_AND_RESOURCES.md Block 1)
+  [ ] Watch the protein structure video (Block 2)
+  [ ] Answer questions 1-7 in 07_QUESTIONS_TO_ANSWER.md in your own words in a Google Doc
 
-Day 2:
-  [ ] Watch ONE 10-minute YouTube video on "antibody structure" (search: "antibody structure
-      explained" or "what is an antibody immunology"). Just to get the visual.
-  [ ] Read ONLY the abstract + introduction of Chennamsetty 2009 (SAP paper).
-      You are not reading it for detail. You are reading to understand why CDR surface
-      chemistry matters for drug behavior.
+Day 3: The data and labels
+  [ ] Read 05_PAPERS_TO_READ.md — Paper 1 (Chennamsetty) and Paper 2 (SAbDab)
+      Read ONLY what it says to read — abstract + intro + one figure each
+  [ ] Go to rcsb.org, search "adalimumab", open 6CR1, click 3D View
+      You are looking at the actual data file your project uses
+  [ ] Go to FDA FAERS dashboard, search adalimumab, look at adverse events listed
+      You are looking at where the toxicity labels come from
+  [ ] Answer questions 8-12 in 07_QUESTIONS_TO_ANSWER.md
 
-Day 3:
-  [ ] Open WALKTHROUGH.ipynb in VS Code. Read Parts 0, 1, and 2 (no code yet).
-  [ ] Write in your own words (not copied): what is exp_aromatic_frac?
-      If you cannot write it in 3 sentences, reread Part 1.
+Day 4: The pipeline and statistics
+  [ ] Watch the AUC-ROC video (Block 4 in 06_VIDEOS_AND_RESOURCES.md)
+  [ ] Watch the Mann-Whitney video (Block 4)
+  [ ] Read PROJECT_MAP.md — the pipeline section (6 steps)
+  [ ] Answer questions 13-19 in 07_QUESTIONS_TO_ANSWER.md
 
-Day 4:
-  [ ] Read the abstract of SAbDab paper (Dunbar 2014). Understand what the database is.
-  [ ] Read the abstract of ITsFlexible (Spoendlin 2025). Understand what it predicts.
-  [ ] Read the abstract of ABodyBuilder3 (Abanades 2024). Confirm: you ran inference, not training.
+Day 5: The models and tools
+  [ ] Read 05_PAPERS_TO_READ.md — Paper 3 (ITsFlexible) and Paper 4 (ABodyBuilder3)
+      Abstract only for each
+  [ ] Answer questions 20-25 in 07_QUESTIONS_TO_ANSWER.md
 
-Day 5 (before trip):
-  [ ] Ensure the backup is complete.
-  [ ] Leave a note/doc with: what session you are on, where you stopped, what's next when you return.
-
----
-
-## YOUR TRIP (approx. July 5 – July 18, ~2 weeks)
-### Goal: No code. Mental understanding only.
-
-During the trip (on phone or printed):
-  [ ] Reread PROJECT_MAP.md
-  [ ] Think about: what is the story of this project in 3 sentences?
-      Who cares about this? What does it add that didn't exist before?
-  [ ] Think about: what are the two honest limitations you would tell a reviewer?
-
-This is not wasted time. Understanding without code is real understanding.
+Day 6-7: Synthesis
+  [ ] Read PROJECT_MAP.md — results section and known issues section
+  [ ] Write your own 1-paragraph summary of the project WITHOUT looking at any file
+  [ ] Do the 3-minute out-loud explanation (end of 07_QUESTIONS_TO_ANSWER.md)
+  [ ] Write down: what do YOU think the two biggest weaknesses of this project are?
+      Not what I told you. What do you actually think after reading everything?
 
 ---
 
-## WEEK 1 BACK (July 19 – July 25)
-### Goal: Set up clean GitHub repo. Run WALKTHROUGH.ipynb yourself, every cell.
+## WEEK 2 — DECIDE (still no code, but now you make your own calls)
+### Goal: Know exactly what Round 2 looks like before touching any code.
 
-Day 1:
-  [ ] Create a new GitHub repository (private for now). Name: tox-eval-bench
-  [ ] Initialize git in /Independent_Research: git init
-  [ ] Create .gitignore that excludes data/sabdab/pdb_files/ (6.3GB, too large)
-  [ ] Push all code + data/tox_eval_bench/ + scripts/ + notebooks to GitHub
-  [ ] Verify someone else could clone it and see the structure
+Day 1-2: Literature search — find what already exists
+  Search Google Scholar for these phrases one at a time:
+    "antibody CDR aromaticity toxicity"
+    "antibody polyreactivity CDR surface"
+    "therapeutic antibody developability structure"
+    "antibody drug safety computational prediction"
 
-Day 2-3:
-  [ ] Open WALKTHROUGH.ipynb. Run EVERY CELL yourself. Do not paste output — run it.
-  [ ] For each cell: before running, say out loud what you expect the output to be.
-      After running: was it what you expected? If not, understand why.
-  [ ] Pay special attention to the STEP 4 cell (computing exp_aromatic_frac manually
-      for adalimumab). Watch it compute the number you've been looking at in the CSV.
+  For each relevant paper you find:
+  [ ] Read abstract only
+  [ ] Answer: does this paper make our project more or less novel?
+  [ ] Write one sentence on how our project relates to it
+  Goal: identify 5-8 papers in the surrounding area. This becomes Related Work.
 
-Day 4:
-  [ ] Run scripts/cdr_structural_patches.py yourself in a terminal.
-      Watch it process each of the 49 antibodies. Read the printed output.
-      Understand what "ok adalimumab aromatic=0.241" means.
+Day 3: Make your own decisions about scope
+  Write answers in a Google Doc. These are YOUR conclusions:
 
-Day 5:
-  [ ] Run the confirmatory statistics (Part 4 of WALKTHROUGH.ipynb).
-      You should reproduce: AUC=0.708, p=0.0083, CI=[0.549, 0.851]
-      If you get different numbers, stop and investigate — don't proceed.
+  Decision 1: Crystal structures only, or include predicted structures (ABodyBuilder3)?
+    Crystal = measured atom positions, more accurate SASA
+    Predicted = computed from sequence, less accurate but more antibodies available
+    What do you think? Why?
 
----
+  Decision 2: Include the flexibility analysis (ITsFlexible) in the paper?
+    It was a null result — showed flexibility does NOT predict toxicity
+    Is a null result worth including? What does it add?
+    Your call.
 
-## WEEK 2 BACK (July 26 – August 1)
-### Goal: Understand and re-run each ablation. Understand what each result means.
+  Decision 3: Include Flow4D?
+    Flow4D is a model YOU trained on Colab that generates CDR loop shapes
+    It was originally planned as a way to study conformational ensembles
+    Does it fit the paper as-is, or is it a separate future project?
+    Your call.
 
-Day 1: seq_vs_struct_ablation.py
-  [ ] Read the script top to bottom before running it.
-  [ ] Identify: what is the input? What is the output? What question does it answer?
-  [ ] Run it. Write down in your own words what the result means.
+  Decision 4: What is the paper title?
+    Write 3 candidates. Pick the one most honestly describing what you found.
 
-Day 2: aggregation_propensity.py (SAP)
-  [ ] Read, understand, run.
-  [ ] Key question: why did the SAP result change from v1 to v2? (chain detection fix)
+  Decision 5: What is the one-sentence contribution?
+    "We show that _______ , using _______ , enabling _______."
 
-Day 3: bfactor_controls.py
-  [ ] Read, understand, run.
-  [ ] Key question: what does "CDR/FW ratio < 1" mean physically?
+Day 4-5: Draft the paper structure (bullet points only, no full sentences yet)
 
-Day 4: Sensitivity analyses
-  [ ] Run the missing-CDR exclusion sensitivity (in WALKTHROUGH.ipynb Part 5).
-  [ ] Run the class-controlled (non-IO) version.
-  [ ] For each: does the result hold? Write your honest assessment.
+  ABSTRACT — 5 sentences:
+    1. The problem
+    2. What we did
+    3. Main finding with number
+    4. Supporting findings / null results
+    5. What this means for the field
 
-Day 5: Review and organize
-  [ ] Make sure all output CSVs are regenerated and match the ones already saved.
-  [ ] Make sure GitHub is updated with all scripts.
-  [ ] Write a README.md that explains how to reproduce everything from a fresh clone.
+  INTRODUCTION — 3 paragraphs:
+    Para 1: why antibody drug toxicity matters clinically
+    Para 2: what computational approaches exist and what gap remains
+    Para 3: what this paper specifically contributes
 
----
+  METHODS — list of sections:
+    - Benchmark construction (FAERS labels, criteria, SAbDab structures)
+    - Chain detection and CDR identification (ANARCI, IMGT)
+    - SASA computation (biotite, antigen stripping, why it matters)
+    - Statistical analysis (Mann-Whitney, bootstrap, permutation)
+    - Ablations (list which ones you decided to include from Decision 1-3 above)
 
-## WEEK 3 BACK (August 2 – August 8)
-### Goal: Understand the surrounding literature. Draft the paper structure.
+  RESULTS — one bullet per finding with the actual number:
+    - Primary: AUC = ?, p = ?, CI = ?
+    - Negative control: framework aromaticity AUC = ?
+    - Null result(s): whichever you decided to include
+    - Sensitivity analyses
 
-Day 1-2: Literature (do NOT read whole papers — abstract + intro + key figure only)
-  [ ] Find 3-5 papers that previously studied antibody drug toxicity computationally.
-      Search: "antibody drug polyreactivity CDR", "antibody aggregation propensity prediction",
-      "therapeutic antibody developability structure"
-  [ ] For each: what did they find? How does our work relate?
+  DISCUSSION:
+    - Why might aromaticity predict toxicity? (the biological mechanism)
+    - Limitations (be specific — not just "small sample size")
+    - What should be done next
 
-Day 3: Paper structure
-  [ ] Draft the section headers and 2-3 bullet points per section (not full sentences yet):
-      - Abstract
-      - Introduction (why does this matter? what gap does it fill?)
-      - Methods (how did we build the benchmark? how did we compute aromaticity?)
-      - Results (primary finding, null results, controls)
-      - Discussion (what does it mean? what are the limitations? what's next?)
-
-Day 4-5: Methods section (first section to write — most factual, least interpretation)
-  [ ] Write the methods in full. Describe exactly what you did. Cite ANARCI, biotite,
-      SAbDab, ITsFlexible, ABodyBuilder3. Reference the pre-registration.
-
----
-
-## WEEK 4 BACK (August 9 – August 15)
-### Goal: Write the paper. Make 3 figures.
-
-Day 1: Figures
-  [ ] Figure 1: strip plot of aromaticity by class (already in WALKTHROUGH.ipynb)
-  [ ] Figure 2: ROC curve with AUC annotation
-  [ ] Figure 3: summary table of all results (primary + nulls + controls)
-
-Day 2-3: Results section
-  [ ] Write what you found. State numbers precisely. Use the exact format:
-      "AUC = 0.708 (95% CI [0.549, 0.851], Mann-Whitney p = 0.0083)"
-  [ ] For every number: know which line of which script produced it.
-
-Day 4: Discussion + Limitations
-  [ ] What does the result mean biologically?
-  [ ] What are the two honest limitations (IO class control, missing CDR residues)?
-  [ ] What should be done next?
-
-Day 5: Introduction + Abstract
-  [ ] Write last. Introduction should explain: why antibody toxicity matters,
-      why existing approaches don't solve it, what this paper contributes.
+Day 6-7: Read the pre-registration
+  Open PREREGISTRATION_aromaticity.md on GitHub
+  (github.com/ArshIa-sHardware/tox-eval-bench → click the file)
+  
+  [ ] Answer: does your planned paper match what was pre-registered?
+  [ ] If you changed scope: write exactly what changed and why
+      Changes from pre-registration must be disclosed honestly in the paper
 
 ---
 
-## AUGUST 16 – 20: Buffer + submission
-  [ ] Read the full draft out loud. Fix anything you cannot explain.
-  [ ] Get one other person to read it (doesn't have to be a biologist).
-  [ ] Submit to the NeurIPS 2026 workshop when CFPs open (expected mid-August).
+## WEEK 3 — RERUN (back on a computer, executing everything yourself)
+### Goal: You ran every step. Every number came from code you executed.
+
+Day 1 — Setup:
+  [ ] Clone repo: git clone https://github.com/ArshIa-sHardware/tox-eval-bench.git
+  [ ] Install dependencies: pip install -r requirements.txt
+  [ ] Get PDB files — copy from external drive or re-download via scripts/download_sabdab.py
+  [ ] Re-download FAERS quarterly files yourself from:
+      fda.gov → Drugs → FAERS → FAERS Public Dashboard → download quarterly ASCII files
+      This is the raw data. You process it yourself. You do not inherit processed results.
+
+Day 2-3 — Core pipeline:
+  [ ] Open WALKTHROUGH.ipynb. Run every cell yourself.
+  [ ] Before each cell: say out loud what you expect
+  [ ] After each cell: did the output match? If not, understand why before continuing
+  [ ] Verify you reproduce: AUC = 0.708, p = 0.0083, CI = [0.549, 0.851]
+  [ ] If numbers differ: stop and investigate. Do not move on.
+
+Day 4 — Ablations (run whichever you decided on in Week 2):
+  [ ] scripts/seq_vs_struct_ablation.py
+  [ ] scripts/bfactor_controls.py
+  [ ] scripts/aggregation_propensity.py
+  [ ] ITsFlexible (if you decided to include it)
+  For each: read the script before running it. Know what it does.
+
+Day 5 — FAERS reprocessing:
+  [ ] Run scripts/phase1_faers_ror.py on the fresh quarterly files you downloaded
+  [ ] Verify you get the same ROR values as in faers_mab_ror.csv
+  [ ] If they differ: investigate. FAERS updates quarterly so small differences are normal.
+  This step proves the labels came from a process you ran, not inherited outputs.
+
+Day 6-7 — Figures:
+  [ ] Figure 1: strip plot of aromaticity by class (WALKTHROUGH.ipynb has the code)
+  [ ] Figure 2: ROC curve with AUC marked
+  [ ] Figure 3: summary table of all results
 
 ---
 
-## Checkpoints — honest gates before moving forward
+## WEEK 4 — WRITE
+### Goal: Complete paper draft you can defend every sentence of.
 
-Before running any code:
-  Can you explain exp_aromatic_frac in 3 sentences without notes? If no → reread Part 1.
+Day 1: Methods (most factual section — write this first)
+  Write in full sentences. Cite ANARCI, biotite, SAbDab, FAERS.
+  Every step should be reproducible from your description alone.
 
-Before writing the paper:
-  Can you answer all 8 questions at the end of WALKTHROUGH.ipynb without looking?
-  If no → run the notebook again and look at each cell's output more carefully.
+Day 2: Results (report numbers, minimal interpretation)
+  Every number must trace back to a specific cell or script output you ran.
 
-Before submitting:
-  Can you explain every number in the abstract from memory?
-  If a reviewer asked "what does chain H in adalimumab's PDB correspond to?" — do you know?
-  If no → do not submit yet.
+Day 3: Discussion and Limitations
+  Limitations must be specific. "The class-controlled result has n=12 confirmed
+  non-IO antibodies and the CI straddles 0.5" is specific.
+  "Small sample size" is not.
+
+Day 4: Introduction and Abstract
+  Write these last. Much easier once the rest exists.
+
+Day 5: Read entire draft out loud
+  If you stumble on a sentence: rewrite it.
+  If you cannot explain a claim: either remove it or go understand it.
+
+Day 6-7: Buffer. One other person reads it.
+
+---
+
+## AUGUST 16-20 — Submit
+  [ ] Check which NeurIPS 2026 workshops posted CFPs (announced after July 11)
+      Best targets: ML4H (Machine Learning for Health), AI4Science
+  [ ] Submit to whichever fits and has an open deadline
+  [ ] Fallback if August is too tight: RECOMB 2027 (deadline ~October 2026)
+
+---
+
+## The gate before each phase
+
+Start Week 2 only after: you answered all 25 questions in your own words
+Start Week 3 only after: you have your own written paper outline and scope decisions
+Start Week 4 only after: you ran every cell and every number matches
+Submit only after: you can explain every number in the abstract from memory
