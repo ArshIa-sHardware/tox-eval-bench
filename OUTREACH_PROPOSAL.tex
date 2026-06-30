@@ -1,0 +1,97 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\titlespacing{\section}{0pt}{8pt}{2pt}
+\setlist[itemize]{leftmargin=1.4em, itemsep=1pt, topsep=2pt}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Virtual Pre-Clinical Trials}\\[3pt]
+  {\large A Multi-Agent Framework for In Silico Clinical Safety Evaluation\\ of Antibody Conformational Ensembles}\\[8pt]
+  {\normalsize Arshia Sharda (independent high-school researcher) \quad$\cdot$\quad
+   Collaborators: Excel Widjaja, Celina Li}\\[2pt]
+  {\small Status: active, seeking faculty research mentorship/advising \quad$\cdot$\quad Target venue: NeurIPS 2026 workshop}
+\end{center}
+
+\vspace{4pt}
+
+\section*{One-line summary}
+We are building the first system that converts an antibody's \textbf{conformational ensemble}
+(how the molecule flexes) into a \textbf{clinical safety / developability prediction},
+arbitrated by a multi-agent reasoning system and benchmarked against real clinical-trial outcomes.
+
+\section*{Problem}
+Roughly 90\% of antibody drug candidates fail in development, and a recurring, measurable driver is
+\textbf{polyspecificity} --- nonspecific ``sticky'' binding to unrelated human proteins
+(Jain et al., \textit{PNAS} 2017). Today's generative antibody AI (e.g.\ Chai-2, DiffAb) optimizes
+``does it bind the target?'' and ignores safety. The standard structure-based safety screen, \textbf{TAP}
+(Raybould et al., \textit{PNAS} 2019), judges from a \textbf{single static structure with fixed rules} ---
+it cannot reason over conformational flexibility, which immunology links directly to polyreactivity.
+Notably, the field has explicitly stated that \textbf{no in silico method exists to predict an antibody's
+off-target cross-reactivity early in development} (Marchand et al., \textit{IJMS} 2022).
+
+\section*{Approach (three contributions)}
+\begin{enumerate}[leftmargin=1.5em, itemsep=3pt, topsep=2pt]
+  \item \textbf{Conformational ensemble flow matching for antibodies.} An SE(3)-equivariant model
+  (equivariant message passing with an equivariant velocity readout, plus cross-conformation attention)
+  that generates an ensemble of 16 backbone conformations from sequence, trained on 12{,}763 SAbDab
+  structures. We frame this as a \textit{coupled-ensemble} generator --- a set of conformations linked by
+  cross-conformation attention --- not a model of temporal dynamics; the novelty is applying the ensemble
+  to clinical safety.
+  \item \textbf{Multi-agent safety arbitration.} A debate among a Physicist agent (binding $\Delta G$ /
+  stability), a Toxicologist agent (tissue-resolved cross-reactivity using GTEx / Human Protein Atlas
+  transcriptomics), and a Lead Scientist arbitrator --- the first port of clinical multi-agent reasoning
+  (cf.\ AgentClinic) to molecular antibody safety.
+  \item \textbf{Tox-Eval Bench.} A benchmark linking antibody structure/ensemble to \textbf{clinical-stage
+  outcomes}, with labels sourced from established databases (Thera-SAbDab, YAbS, Jain 2017).
+\end{enumerate}
+
+\section*{What is genuinely novel (stated honestly)}
+We do \textbf{not} claim a more accurate sequence-based polyreactivity classifier --- that field is mature.
+Our contribution is \textbf{interpretable, tissue-resolved, ensemble-aware} safety reasoning: instead of a
+single polyreactivity score, the system flags \textit{which tissues} may be at risk and \textit{why}
+(which flexible loop), benchmarked on real outcomes. We adapt the tissue-resolved transcriptomic paradigm
+(proven for T-cell receptors in ARDitox/CrossDome) to antibodies for the first time, integrated with
+conformational flexibility.
+
+\section*{Methodology \& scientific rigor}
+\begin{itemize}
+  \item \textbf{Endpoint:} polyspecificity / developability risk (a measured quantity), not vague ``toxicity.''
+  \item \textbf{Primary baseline:} TAP (single-structure, fixed-rule) --- we test whether ensemble + reasoning beats it.
+  \item \textbf{Flexibility grounding:} validate generated per-residue flexibility against crystallographic
+  B-factors (kept independent of training), addressing the limitation that the model trains on static crystal structures.
+  \item \textbf{Ablations:} no-Toxicologist; single-agent (no debate); static single-structure vs ensemble;
+  full system. Statistics via McNemar's test and bootstrap confidence intervals.
+\end{itemize}
+
+\section*{Current status}
+The full training and evaluation pipeline is implemented and validated end-to-end (reproducible seeding,
+leakage-free PDB-grouped train/validation split, EMA, mixed precision, checkpoint-resume). The model's
+velocity field is verified SE(3)-equivariant. Full-scale training and Tox-Eval Bench construction are underway.
+
+\section*{What I am seeking}
+Scientific mentorship/advising on (a) validating conformational-ensemble realism, (b) rigorous benchmark
+design for clinical-outcome prediction, and (c) framing the multi-agent contribution for a top-tier ML venue.
+I am self-directed and do the implementation; I am looking for guidance, critique, and ideally a co-advising
+relationship toward a workshop submission.
+
+\section*{Selected references}
+\begin{itemize}[itemsep=0pt]
+  \item Jain et al., \textit{Biophysical properties of the clinical-stage antibody landscape}, PNAS 2017.
+  \item Raybould et al., \textit{Five computational developability guidelines (TAP)}, PNAS 2019.
+  \item Raybould et al., \textit{Thera-SAbDab}, Nucleic Acids Research 2020.
+  \item Jing et al., \textit{AlphaFold meets Flow Matching for protein ensembles (AlphaFlow)}, ICML 2024.
+  \item Bose et al., \textit{SE(3) Stochastic Flow Matching (FoldFlow)}, 2023.
+  \item Marchand et al., \textit{In silico antibody similarity predicts off-target reactivity}, IJMS 2022.
+  \item Schmidt et al., \textit{AgentClinic}, 2024.
+\end{itemize}
+
+\end{document}

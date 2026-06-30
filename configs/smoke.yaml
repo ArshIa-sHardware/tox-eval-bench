@@ -1,0 +1,43 @@
+model:
+  n_residues: 64
+  d_model: 32
+  n_egnn_layers: 2
+  T: 8
+  n_temporal_heads: 2
+  dropout: 0.1
+  grad_checkpoint: true
+
+training:
+  batch_size: 4
+  learning_rate: 3e-4
+  n_epochs: 10
+  temporal_loss_weight: 0.1
+  sigma: 0.1
+  n_flow_steps: 100
+
+data:
+  sabdab_path: data/sabdab
+  oas_path: data/oas
+  gtex_path: data/gtex
+  tox_eval_bench_path: data/tox_eval_bench
+  max_residues: 64
+  resolution_cutoff: 3.0
+
+generation:
+  n_candidates: 10
+  n_flow_steps: 100
+
+agents:
+  model: claude-opus-4-8
+  temperature: 0.2
+  binding_affinity_threshold: -8.0
+  cross_reactivity_threshold: 0.3
+  max_debate_rounds: 3
+
+evaluation:
+  rmsd_min: 0.5
+  rmsd_max: 5.0
+
+logging:
+  project: virtual-preclinical-trials
+  entity: null

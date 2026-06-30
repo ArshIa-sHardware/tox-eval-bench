@@ -1,0 +1,929 @@
+{
+  "adalimumab": {
+    "pdb": "6cr1",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "atezolizumab": {
+    "pdb": "5xxy",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "certolizumab": {
+    "pdb": "5wuv",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "dostarlimab": {
+    "pdb": "7wsl",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "D"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "erenumab": {
+    "pdb": "6umh",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "h"
+    ],
+    "all_VL": [
+      "L",
+      "l"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'h'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'l'] \u2014 using first (L)"
+    ]
+  },
+  "golimumab": {
+    "pdb": "5yoy",
+    "VH": "H",
+    "VL": "D",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "L",
+      "A",
+      "B",
+      "C",
+      "J",
+      "K"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "G",
+      "I",
+      "P",
+      "Q",
+      "R"
+    ],
+    "all_VL": [
+      "D",
+      "E",
+      "F",
+      "M",
+      "N",
+      "O"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'G', 'I', 'P', 'Q', 'R'] \u2014 using first (H)",
+      "Multiple VL chains found: ['D', 'E', 'F', 'M', 'N', 'O'] \u2014 using first (D)"
+    ]
+  },
+  "infliximab": {
+    "pdb": "6ugs",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "A"
+    ],
+    "all_VL": [
+      "L",
+      "B"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'A'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'B'] \u2014 using first (L)"
+    ]
+  },
+  "ipilimumab": {
+    "pdb": "9dq4",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "ixekizumab": {
+    "pdb": "6nou",
+    "VH": "A",
+    "VL": "A",
+    "antigen": [],
+    "nanobody": false,
+    "scfv": true,
+    "scfv_vh_end": 120,
+    "all_VH": [
+      "A"
+    ],
+    "all_VL": [
+      "A"
+    ],
+    "warnings": [
+      "scFv structure \u2014 VH (pos 0-119) and VL (pos 120-230) in single chain A"
+    ]
+  },
+  "nivolumab": {
+    "pdb": "5ggq",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "pembrolizumab": {
+    "pdb": "5ggs",
+    "VH": "A",
+    "VL": "B",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "Y",
+      "Z"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "A",
+      "C"
+    ],
+    "all_VL": [
+      "B",
+      "D"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['A', 'C'] \u2014 using first (A)",
+      "Multiple VL chains found: ['B', 'D'] \u2014 using first (B)"
+    ]
+  },
+  "rituximab": {
+    "pdb": "4kaq",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "secukinumab": {
+    "pdb": "9sfx",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "C"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "B"
+    ],
+    "all_VL": [
+      "L",
+      "A"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'B'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'A'] \u2014 using first (L)"
+    ]
+  },
+  "talquetamab": {
+    "pdb": "9ima",
+    "VH": "C",
+    "VL": "D",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A",
+      "B"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "C"
+    ],
+    "all_VL": [
+      "D"
+    ],
+    "warnings": []
+  },
+  "tiragolumab": {
+    "pdb": "8jeq",
+    "VH": "A",
+    "VL": "B",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "A"
+    ],
+    "all_VL": [
+      "B"
+    ],
+    "warnings": []
+  },
+  "tremelimumab": {
+    "pdb": "5ggv",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "Y"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "ustekinumab": {
+    "pdb": "3hmx",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A",
+      "B"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "vibostolimab": {
+    "pdb": "8vtd",
+    "VH": "B",
+    "VL": "A",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "C"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "B"
+    ],
+    "all_VL": [
+      "A"
+    ],
+    "warnings": []
+  },
+  "bevacizumab": {
+    "pdb": "7v5n",
+    "VH": "B",
+    "VL": "A",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "B",
+      "F"
+    ],
+    "all_VL": [
+      "A",
+      "E"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['B', 'F'] \u2014 using first (B)",
+      "Multiple VL chains found: ['A', 'E'] \u2014 using first (A)"
+    ]
+  },
+  "canakinumab": {
+    "pdb": "4g5z",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "panitumumab": {
+    "pdb": "5sx5",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "M",
+      "N"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "J"
+    ],
+    "all_VL": [
+      "L",
+      "K"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'J'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'K'] \u2014 using first (L)"
+    ]
+  },
+  "natalizumab": {
+    "pdb": "6fg1",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "A"
+    ],
+    "all_VL": [
+      "L",
+      "D"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'A'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'D'] \u2014 using first (L)"
+    ]
+  },
+  "anifrolumab": {
+    "pdb": "4qxg",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "avelumab": {
+    "pdb": "4nki",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "basiliximab": {
+    "pdb": "1mim",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "belimumab": {
+    "pdb": "5y9k",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "bezlotoxumab": {
+    "pdb": "4np4",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "I"
+    ],
+    "all_VL": [
+      "L",
+      "M"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'I'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'M'] \u2014 using first (L)"
+    ]
+  },
+  "bimekizumab": {
+    "pdb": "8ruu",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "X",
+      "Y"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "B"
+    ],
+    "all_VL": [
+      "L",
+      "C"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'B'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'C'] \u2014 using first (L)"
+    ]
+  },
+  "burosumab": {
+    "pdb": "7ven",
+    "VH": "B",
+    "VL": "A",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "B"
+    ],
+    "all_VL": [
+      "A"
+    ],
+    "warnings": []
+  },
+  "caplacizumab": {
+    "pdb": "7a6o",
+    "VH": "B",
+    "VL": null,
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": true,
+    "all_VH": [
+      "B"
+    ],
+    "all_VL": [],
+    "warnings": [
+      "Nanobody detected (VHH only, chain B, len=128)"
+    ]
+  },
+  "concizumab": {
+    "pdb": "4dtg",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "K"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "crovalimab": {
+    "pdb": "5b71",
+    "VH": "B",
+    "VL": "A",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "E",
+      "F"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "B",
+      "D"
+    ],
+    "all_VL": [
+      "A",
+      "C"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['B', 'D'] \u2014 using first (B)",
+      "Multiple VL chains found: ['A', 'C'] \u2014 using first (A)"
+    ]
+  },
+  "daratumumab": {
+    "pdb": "7dun",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "dupilumab": {
+    "pdb": "6wgb",
+    "VH": "A",
+    "VL": "B",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "A",
+      "C"
+    ],
+    "all_VL": [
+      "B",
+      "D"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['A', 'C'] \u2014 using first (A)",
+      "Multiple VL chains found: ['B', 'D'] \u2014 using first (B)"
+    ]
+  },
+  "durvalumab": {
+    "pdb": "5xj4",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "garadacimab": {
+    "pdb": "8r8d",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A",
+      "B"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "E"
+    ],
+    "all_VL": [
+      "L",
+      "I"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'E'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'I'] \u2014 using first (L)"
+    ]
+  },
+  "guselkumab": {
+    "pdb": "4m6m",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "ibalizumab": {
+    "pdb": "3o2d",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "idarucizumab": {
+    "pdb": "4jn2",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H",
+      "B"
+    ],
+    "all_VL": [
+      "L",
+      "A"
+    ],
+    "warnings": [
+      "Multiple VH chains found: ['H', 'B'] \u2014 using first (H)",
+      "Multiple VL chains found: ['L', 'A'] \u2014 using first (L)"
+    ]
+  },
+  "isatuximab": {
+    "pdb": "4cmh",
+    "VH": "B",
+    "VL": "C",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "B"
+    ],
+    "all_VL": [
+      "C"
+    ],
+    "warnings": []
+  },
+  "lanadelumab": {
+    "pdb": "4pub",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "lebrikizumab": {
+    "pdb": "4i77",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "Z"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "ofatumumab": {
+    "pdb": "3giz",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "pertuzumab": {
+    "pdb": "1l7i",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "ramucirumab": {
+    "pdb": "3s34",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "rozanolixizumab": {
+    "pdb": "6fgb",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A",
+      "B"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "tezepelumab": {
+    "pdb": "5j13",
+    "VH": "C",
+    "VL": "B",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "A"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "C"
+    ],
+    "all_VL": [
+      "B"
+    ],
+    "warnings": []
+  },
+  "toripalimab": {
+    "pdb": "6jbt",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "F"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  },
+  "tralokinumab": {
+    "pdb": "5l6y",
+    "VH": "H",
+    "VL": "L",
+    "VH_type": "H",
+    "VL_type": null,
+    "antigen": [
+      "C"
+    ],
+    "nanobody": false,
+    "all_VH": [
+      "H"
+    ],
+    "all_VL": [
+      "L"
+    ],
+    "warnings": []
+  }
+}

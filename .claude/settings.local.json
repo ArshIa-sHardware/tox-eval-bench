@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -u experiments/phase1_4d_generation/ab_test_bfactor.py)",
+      "Bash(python3 -c \":*)",
+      "Bash(python3 -u experiments/phase1_4d_generation/ab_test_inference_scaling.py)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -c \"import esm; print\\(''ESM OK:'', esm.__version__\\)\")",
+      "Bash(python3 -u experiments/phase1_4d_generation/ab_test_full.py)",
+      "Bash(python3 -c ' *)",
+      "Bash(cp '/Users/irene/Downloads/Independent_Research 2/flow4d_checkpoints/flow4d_resume.pt' /Users/irene/Downloads/Independent_Research/experiments/phase1_4d_generation/checkpoints/flow4d_resume.pt)",
+      "Bash(cp '/Users/irene/Downloads/Independent_Research 2/flow4d_checkpoints/flow4d_best.pt' /Users/irene/Downloads/Independent_Research/experiments/phase1_4d_generation/checkpoints/flow4d_best_ir2.pt)",
+      "Bash(caffeinate -d)",
+      "Bash(echo \"caffeinate PID: $!\")",
+      "Bash(find /Users/irene/Downloads -name \"flow4d_cdr*\" 2>/dev/null)",
+      "Bash(python3 scripts/run_itsflexible.py)",
+      "Bash(pip3 show *)",
+      "Bash(python3 -c \"import Bio; print\\('biopython ok'\\)\")",
+      "Bash(python3 -c \"import requests; r = requests.post\\('https://www.camsolmethod.com/api/v1/score', json={'sequence': 'MKTAYIAKQRQISFVKSHFSRQ'}, timeout=10\\); print\\(r.status_code\\)\")",
+      "Bash(python3 scripts/pdb_chain_utils.py data/sabdab/pdb_files/6cr1.pdb)",
+      "Bash(python3 scripts/pdb_chain_utils.py data/sabdab/pdb_files/4nki.pdb)",
+      "Bash(python3 scripts/pdb_chain_utils.py data/sabdab/pdb_files/7a6o.pdb)",
+      "Bash(python3 scripts/pdb_chain_utils.py data/sabdab/pdb_files/5ggs.pdb)",
+      "Bash(python3 scripts/pdb_chain_utils.py data/sabdab/pdb_files/6umh.pdb)"
+    ]
+  }
+}

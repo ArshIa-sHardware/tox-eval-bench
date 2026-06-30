@@ -1,0 +1,21 @@
+{
+  "n_total": 90,
+  "by_label": {
+    "FAERS-signal-confirmed": 57,
+    "clinically-tolerated": 33
+  },
+  "by_split": {
+    "train": 63,
+    "test": 27
+  },
+  "by_label_split": {
+    "FAERS-signal-confirmed|train": 40,
+    "FAERS-signal-confirmed|test": 17,
+    "clinically-tolerated|train": 23,
+    "clinically-tolerated|test": 10
+  },
+  "with_crystal": 52,
+  "with_predicted": 88,
+  "with_crystal_aromaticity": 51,
+  "with_flexibility": 22
+}

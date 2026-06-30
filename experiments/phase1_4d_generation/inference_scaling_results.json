@@ -1,0 +1,11 @@
+{
+  "condition_A_uniform_sample": {
+    "mean_r": -0.015674442052841187,
+    "pooled_r": -0.041957254869110464
+  },
+  "condition_C_bfactor_inference": {
+    "mean_r": 0.8467951416969299,
+    "pooled_r": 0.31604513667713374
+  },
+  "delta": 0.8624695837497711
+}

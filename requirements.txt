@@ -1,0 +1,17 @@
+torch>=2.2.0
+numpy>=1.26.0
+biopython>=1.83
+requests>=2.31.0
+tqdm>=4.66.0
+pyyaml>=6.0
+einops>=0.7.0
+scipy>=1.12.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+anthropic>=0.25.0
+chromadb>=0.4.0
+sentence-transformers>=2.7.0
+wandb>=0.16.0
+mdanalysis>=2.7.0
+biotite>=0.40.0

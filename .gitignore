@@ -1,0 +1,7 @@
+data/sabdab/pdb_files/
+data/predicted_structures/
+data/oas/
+data/gtex/
+__pycache__/
+*.pyc
+.DS_Store
