@@ -6,14 +6,14 @@
 
 ## What is in this folder (read in this order)
 
-1. 00_START_HERE.md          ← you are reading this
-2. 01_WHAT_IS_THE_PROJECT.md ← the project explained simply, with diagrams in text
-3. 02_CONCEPTS_GLOSSARY.md   ← every term explained in plain English
-4. 03_THE_PIPELINE.md        ← exactly what the code does, step by step
-5. 04_THE_RESULTS.md         ← what we found, what it means, what the numbers say
-6. 05_PAPERS_TO_READ.md      ← the 4 key papers with links, what to read in each
-7. 06_VIDEOS_AND_RESOURCES.md← YouTube videos and web resources to build intuition
-8. 07_QUESTIONS_TO_ANSWER.md ← questions to answer by end of trip (your checkpoints)
+1. 00_START_HERE.md           ← you are reading this
+2. 02_WHAT_CHANGED_AND_WHY.md ← READ THIS SECOND. What the original plan was, what
+                                 actually got built, what went wrong and why (plain English).
+                                 Read this before anything else — it gives you the full picture.
+3. 01_WHAT_IS_THE_PROJECT.md  ← the project as it stands now, explained simply
+4. 05_PAPERS_TO_READ.md       ← the 4 key papers with links, what to read in each
+5. 06_VIDEOS_AND_RESOURCES.md ← YouTube videos and web resources to build intuition
+6. 07_QUESTIONS_TO_ANSWER.md  ← questions to answer by end of trip (your checkpoints)
 
 ---
 
